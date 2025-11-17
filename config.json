@@ -1,0 +1,16 @@
+{
+    "L1": {
+        "size": 32768,
+        "block_size": 64,
+        "associativity": 4,
+        "replacement_policy": "LRU",
+        "write_policy": "write-back"
+    },
+    "L2": {
+        "size": 262144,
+        "block_size": 64,
+        "associativity": 8,
+        "replacement_policy": "LRU",
+        "write_policy": "write-back"
+    }
+}
